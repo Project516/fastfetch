@@ -165,6 +165,18 @@ static const FFlogo E[] = {
         .colorTitle = FF_COLOR_FG_DEFAULT,
     },
     #endif
+    #ifdef FASTFETCH_DATATEXT_LOGO_EV3DEV
+    // ev3dev
+    {
+        .names = { "ev3dev" },
+        .lines = FASTFETCH_DATATEXT_LOGO_EV3DEV,
+        .colors = {
+            FF_COLOR_FG_256 "208",
+        },
+        .colorKeys = FF_COLOR_FG_256 "208",
+        .colorTitle = FF_COLOR_FG_256 "208",
+    },
+    #endif
     #ifdef FASTFETCH_DATATEXT_LOGO_EVOLUTIONOS
     // EvolutionOS
     {
